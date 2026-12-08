@@ -1,0 +1,203 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+h5 ready: /root/h5/record_dataset_VideoUnmaskSwap.h5 (23.2 GB) after 143 s
+100 episodes in h5; using the first 100
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+ep   0  targets 1  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.4  bound    2.4  gap    0.0  wrong-container frozen 0 bound 0  success  17.8 s
+ep   1  targets 1  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp   29.4  frozen   26.2  bound    2.2  gap   24.0  wrong-container frozen 1 bound 0  success  18.4 s
+ep   2  targets 1  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   48.5  frozen   46.4  bound    3.0  gap   43.4  wrong-container frozen 1 bound 0  success  16.8 s
+ep   3  targets 2  blue cube   hide   32  t*  216 (first_policy)  hidden 1  disp    0.0  frozen    2.8  bound    2.8  gap   -0.0  wrong-container frozen 0 bound 0  success  25.3 s
+ep   4  targets 1  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.8  bound    2.8  gap    0.0  wrong-container frozen 0 bound 0  success  18.2 s
+ep   5  targets 2  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   40.5  frozen   38.2  bound    1.8  gap   36.4  wrong-container frozen 1 bound 0  success  20.1 s
+ep   6  targets 1  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp   31.4  frozen   33.6  bound    3.5  gap   30.1  wrong-container frozen 1 bound 0  success  14.8 s
+ep   7  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp   35.3  frozen   35.6  bound    2.9  gap   32.6  wrong-container frozen 1 bound 0  success  21.0 s
+ep   8  targets 2  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   37.2  frozen   35.9  bound    2.9  gap   33.0  wrong-container frozen 1 bound 0  success  17.4 s
+ep   9  targets 2  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.4  bound    2.4  gap   -0.0  wrong-container frozen 0 bound 0  success  21.0 s
+ep  10  targets 1  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp   41.7  frozen   39.6  bound    2.6  gap   37.0  wrong-container frozen 1 bound 0  success  13.4 s
+ep  11  targets 2  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp   41.0  frozen   38.4  bound    0.6  gap   37.8  wrong-container frozen 1 bound 0  success  20.6 s
+ep  12  targets 2  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap    0.0  wrong-container frozen 0 bound 0  success  12.2 s
+ep  13  targets 1  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    1.5  bound    1.5  gap   -0.0  wrong-container frozen 0 bound 0  success  9.7 s
+ep  14  targets 1  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp   47.7  frozen   47.1  bound    3.1  gap   44.0  wrong-container frozen 1 bound 0  success  8.1 s
+ep  15  targets 2  green cube  hide   32  t*  216 (first_policy)  hidden 1  disp   26.9  frozen   24.5  bound    1.5  gap   23.0  wrong-container frozen 1 bound 0  success  16.3 s
+ep  16  targets 1  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   51.7  frozen   52.5  bound    3.9  gap   48.6  wrong-container frozen 1 bound 0  success  8.3 s
+ep  17  targets 2  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp    0.0  frozen    3.1  bound    3.1  gap   -0.0  wrong-container frozen 0 bound 0  success  12.7 s
+ep  18  targets 1  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   36.3  frozen   33.8  bound    1.5  gap   32.3  wrong-container frozen 1 bound 0  success  8.4 s
+ep  19  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.6  bound    2.6  gap   -0.0  wrong-container frozen 0 bound 0  success  15.0 s
+ep  20  targets 2  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap   -0.0  wrong-container frozen 0 bound 0  success  15.0 s
+ep  21  targets 2  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   50.7  frozen   47.9  bound    1.6  gap   46.2  wrong-container frozen 1 bound 0  success  13.9 s
+ep  22  targets 1  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp   53.8  frozen   51.8  bound    1.9  gap   49.9  wrong-container frozen 1 bound 0  success  10.4 s
+ep  23  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.5  bound    2.5  gap    0.0  wrong-container frozen 0 bound 0  success  14.5 s
+ep  24  targets 2  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap    0.0  wrong-container frozen 0 bound 0  success  13.6 s
+ep  25  targets 1  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp   38.9  frozen   40.6  bound    3.7  gap   36.8  wrong-container frozen 1 bound 0  success  9.1 s
+ep  26  targets 1  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp    0.0  frozen    2.9  bound    2.9  gap    0.0  wrong-container frozen 0 bound 0  success  9.3 s
+ep  27  targets 2  red cube    hide   32  t*  216 (first_policy)  hidden 1  disp   36.7  frozen   34.0  bound    1.6  gap   32.4  wrong-container frozen 1 bound 0  success  15.2 s
+ep  28  targets 2  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    3.1  bound    3.1  gap    0.0  wrong-container frozen 0 bound 0  success  14.5 s
+ep  29  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    3.7  bound    3.7  gap    0.0  wrong-container frozen 0 bound 0  success  15.6 s
+ep  30  targets 1  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp   43.5  frozen   43.7  bound    3.4  gap   40.3  wrong-container frozen 1 bound 0  success  9.0 s
+ep  31  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp   33.0  frozen   34.7  bound    3.5  gap   31.2  wrong-container frozen 1 bound 0  success  15.3 s
+ep  32  targets 1  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.9  bound    2.9  gap    0.0  wrong-container frozen 0 bound 0  success  10.4 s
+ep  33  targets 1  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp    0.0  frozen    2.3  bound    2.3  gap    0.0  wrong-container frozen 0 bound 0  success  8.5 s
+ep  34  targets 1  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp   51.6  frozen   52.2  bound    3.8  gap   48.4  wrong-container frozen 1 bound 0  success  10.2 s
+ep  35  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp   75.9  frozen   74.5  bound    3.9  gap   70.6  wrong-container frozen 1 bound 0  success  14.8 s
+ep  36  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.9  bound    2.9  gap    0.0  wrong-container frozen 0 bound 0  success  14.3 s
+ep  37  targets 1  red cube    hide   32  t*  114 (first_policy)  hidden 1  disp   35.8  frozen   35.9  bound    2.9  gap   33.0  wrong-container frozen 1 bound 0  success  8.4 s
+ep  38  targets 1  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp   49.3  frozen   49.5  bound    3.6  gap   45.9  wrong-container frozen 1 bound 0  success  9.8 s
+ep  39  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp   46.2  frozen   46.4  bound    3.3  gap   43.1  wrong-container frozen 1 bound 0  success  14.4 s
+ep  40  targets 2  red cube    hide   32  t*  114 (first_policy)  hidden 1  disp   47.3  frozen   48.7  bound    4.1  gap   44.6  wrong-container frozen 1 bound 0  success  12.8 s
+ep  41  targets 2  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.6  bound    2.6  gap   -0.0  wrong-container frozen 0 bound 0  success  14.2 s
+ep  42  targets 1  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp   27.3  frozen   29.8  bound    3.7  gap   26.1  wrong-container frozen 1 bound 0  success  10.1 s
+ep  43  targets 2  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp   44.1  frozen   43.1  bound    2.8  gap   40.3  wrong-container frozen 1 bound 0  success  15.1 s
+ep  44  targets 1  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   41.9  frozen   39.4  bound    1.3  gap   38.1  wrong-container frozen 1 bound 0  success  8.5 s
+ep  45  targets 1  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.8  bound    2.8  gap    0.0  wrong-container frozen 0 bound 0  success  9.4 s
+ep  46  targets 1  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    1.6  bound    1.6  gap    0.0  wrong-container frozen 0 bound 0  success  9.7 s
+ep  47  targets 2  green cube  hide   32  t*  216 (first_policy)  hidden 1  disp    0.0  frozen    3.2  bound    3.2  gap   -0.0  wrong-container frozen 0 bound 0  success  17.3 s
+ep  48  targets 1  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   37.3  frozen   37.2  bound    3.1  gap   34.0  wrong-container frozen 1 bound 0  success  8.5 s
+ep  49  targets 1  red cube    hide   32  t*  114 (first_policy)  hidden 1  disp   39.4  frozen   39.7  bound    3.6  gap   36.2  wrong-container frozen 1 bound 0  success  9.3 s
+ep  50  targets 1  red cube    hide   32  t*  114 (first_policy)  hidden 1  disp   37.7  frozen   38.5  bound    3.1  gap   35.3  wrong-container frozen 1 bound 0  success  8.6 s
+ep  51  targets 2  red cube    hide   32  t*  216 (first_policy)  hidden 1  disp    0.0  frozen    3.4  bound    3.4  gap    0.0  wrong-container frozen 0 bound 0  success  17.3 s
+ep  52  targets 1  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp   40.4  frozen   40.5  bound    3.2  gap   37.2  wrong-container frozen 1 bound 0  success  10.8 s
+ep  53  targets 2  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp   46.2  frozen   45.7  bound    3.4  gap   42.3  wrong-container frozen 1 bound 0  success  13.6 s
+ep  54  targets 1  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp   36.2  frozen   38.0  bound    3.6  gap   34.3  wrong-container frozen 1 bound 0  success  10.9 s
+ep  55  targets 2  red cube    hide   32  t*  216 (first_policy)  hidden 1  disp   35.0  frozen   34.9  bound    2.8  gap   32.0  wrong-container frozen 1 bound 0  success  17.0 s
+ep  56  targets 2  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp   74.9  frozen   76.5  bound    5.0  gap   71.5  wrong-container frozen 1 bound 0  success  15.9 s
+ep  57  targets 2  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   30.4  frozen   31.1  bound    3.1  gap   28.0  wrong-container frozen 1 bound 0  success  13.4 s
+ep  58  targets 1  red cube    hide   32  t*  114 (first_policy)  hidden 1  disp   45.7  frozen   46.1  bound    3.3  gap   42.9  wrong-container frozen 1 bound 0  success  9.5 s
+ep  59  targets 2  blue cube   hide   32  t*  216 (first_policy)  hidden 1  disp   52.5  frozen   53.1  bound    3.5  gap   49.6  wrong-container frozen 1 bound 0  success  17.1 s
+ep  60  targets 1  red cube    hide   32  t*  114 (first_policy)  hidden 1  disp   45.2  frozen   45.4  bound    3.4  gap   42.0  wrong-container frozen 1 bound 0  success  9.3 s
+ep  61  targets 1  red cube    hide   32  t*  114 (first_policy)  hidden 1  disp   29.7  frozen   28.9  bound    3.4  gap   25.5  wrong-container frozen 1 bound 0  success  9.8 s
+ep  62  targets 1  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp   37.2  frozen   34.1  bound    1.5  gap   32.6  wrong-container frozen 1 bound 0  success  10.2 s
+ep  63  targets 2  blue cube   hide   32  t*  216 (first_policy)  hidden 1  disp   40.6  frozen   42.6  bound    3.7  gap   39.0  wrong-container frozen 1 bound 0  success  17.4 s
+ep  64  targets 1  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp    0.0  frozen    2.9  bound    2.9  gap    0.0  wrong-container frozen 0 bound 0  success  8.6 s
+ep  65  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    3.2  bound    3.2  gap   -0.0  wrong-container frozen 0 bound 0  success  15.7 s
+ep  66  targets 1  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp   24.6  frozen   26.4  bound    3.4  gap   22.9  wrong-container frozen 1 bound 0  success  10.9 s
+ep  67  targets 2  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp   21.1  frozen   17.7  bound    3.1  gap   14.7  wrong-container frozen 1 bound 0  success  14.6 s
+ep  68  targets 2  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap   -0.0  wrong-container frozen 0 bound 0  success  14.4 s
+ep  69  targets 2  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp   37.6  frozen   39.5  bound    3.6  gap   35.9  wrong-container frozen 1 bound 0  success  13.1 s
+ep  70  targets 1  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp   35.2  frozen   35.2  bound    3.2  gap   32.0  wrong-container frozen 1 bound 0  success  10.8 s
+ep  71  targets 2  green cube  hide   32  t*  216 (first_policy)  hidden 1  disp   48.9  frozen   49.9  bound    3.7  gap   46.2  wrong-container frozen 1 bound 0  success  16.6 s
+ep  72  targets 2  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp   48.6  frozen   49.9  bound    3.9  gap   46.0  wrong-container frozen 1 bound 0  success  14.7 s
+ep  73  targets 1  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp   36.9  frozen   36.6  bound    3.1  gap   33.6  wrong-container frozen 1 bound 0  success  8.9 s
+ep  74  targets 1  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp   48.0  frozen   45.6  bound    1.1  gap   44.4  wrong-container frozen 1 bound 0  success  10.6 s
+ep  75  targets 2  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp   37.4  frozen   37.3  bound    3.0  gap   34.3  wrong-container frozen 1 bound 0  success  15.3 s
+ep  76  targets 2  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   35.6  frozen   37.3  bound    3.5  gap   33.8  wrong-container frozen 1 bound 0  success  13.9 s
+ep  77  targets 2  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap    0.0  wrong-container frozen 0 bound 0  success  14.3 s
+ep  78  targets 1  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp    0.0  frozen    3.0  bound    3.0  gap    0.0  wrong-container frozen 0 bound 0  success  9.2 s
+ep  79  targets 2  blue cube   hide   32  t*  216 (first_policy)  hidden 1  disp    0.0  frozen    3.0  bound    3.0  gap    0.0  wrong-container frozen 0 bound 0  success  16.7 s
+ep  80  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp    0.1  frozen    2.5  bound    2.6  gap   -0.1  wrong-container frozen 0 bound 0  success  14.9 s
+ep  81  targets 2  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp   60.4  frozen   57.3  bound    1.4  gap   56.0  wrong-container frozen 1 bound 0  success  13.1 s
+ep  82  targets 1  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp    0.0  frozen    2.1  bound    2.1  gap    0.0  wrong-container frozen 0 bound 0  success  9.1 s
+ep  83  targets 2  red cube    hide   32  t*  216 (first_policy)  hidden 1  disp   29.3  frozen   26.3  bound    1.8  gap   24.5  wrong-container frozen 1 bound 0  success  16.5 s
+ep  84  targets 1  red cube    hide   32  t*  114 (first_policy)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap   -0.0  wrong-container frozen 0 bound 0  success  8.8 s
+ep  85  targets 2  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp   41.0  frozen   40.7  bound    2.9  gap   37.8  wrong-container frozen 1 bound 0  success  14.9 s
+ep  86  targets 1  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp   51.3  frozen   50.6  bound    3.1  gap   47.4  wrong-container frozen 1 bound 0  success  10.9 s
+ep  87  targets 2  red cube    hide   32  t*  216 (first_policy)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap    0.0  wrong-container frozen 0 bound 0  success  16.4 s
+ep  88  targets 2  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    1.7  bound    1.7  gap   -0.0  wrong-container frozen 0 bound 0  success  16.0 s
+ep  89  targets 2  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    3.1  bound    3.1  gap   -0.0  wrong-container frozen 0 bound 0  success  15.3 s
+ep  90  targets 1  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp   44.8  frozen   44.3  bound    2.8  gap   41.5  wrong-container frozen 1 bound 0  success  9.7 s
+ep  91  targets 2  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp   27.7  frozen   29.2  bound    2.8  gap   26.4  wrong-container frozen 1 bound 0  success  14.4 s
+ep  92  targets 2  blue cube   hide   32  t*  114 (first_policy)  hidden 1  disp    0.0  frozen    2.6  bound    2.5  gap    0.0  wrong-container frozen 0 bound 0  success  12.9 s
+ep  93  targets 1  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    2.6  bound    2.6  gap   -0.0  wrong-container frozen 0 bound 0  success  10.9 s
+ep  94  targets 1  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   45.8  frozen   45.6  bound    3.0  gap   42.6  wrong-container frozen 1 bound 0  success  8.7 s
+ep  95  targets 2  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp   73.4  frozen   72.1  bound    3.6  gap   68.6  wrong-container frozen 1 bound 0  success  11.9 s
+ep  96  targets 1  green cube  hide   32  t*  114 (first_policy)  hidden 1  disp   45.1  frozen   43.7  bound    2.5  gap   41.3  wrong-container frozen 1 bound 0  success  8.7 s
+ep  97  targets 2  red cube    hide   32  t*  168 (first_policy)  hidden 1  disp    0.0  frozen    3.0  bound    3.0  gap    0.0  wrong-container frozen 0 bound 0  success  10.6 s
+ep  98  targets 1  green cube  hide   32  t*  168 (first_policy)  hidden 1  disp   49.1  frozen   45.9  bound    2.3  gap   43.6  wrong-container frozen 1 bound 0  success  8.3 s
+ep  99  targets 2  blue cube   hide   32  t*  168 (first_policy)  hidden 1  disp    0.1  frozen    2.4  bound    2.3  gap    0.1  wrong-container frozen 0 bound 0  success  9.8 s
+
+VideoUnmaskSwap train, all: 100 episodes
+  gap > 10 px (frozen - bound at t*): 62 of 100
+  frozen error > 10 px at t*:         62 of 100
+  disp_px    n=100  median   35.1  quartiles [   0.0,   44.3]  max   75.9
+  frozen_px  n=100  median   34.1  quartiles [   2.9,   43.7]  max   76.5
+  bound_px   n=100  median    2.9  quartiles [   2.6,    3.4]  max    5.0
+  gap_px     n=100  median   32.0  quartiles [   0.0,   40.6]  max   71.5
+
+VideoUnmaskSwap train, moved (disp >= 10 px): 62 episodes
+  gap > 10 px (frozen - bound at t*): 62 of 62
+  frozen error > 10 px at t*:         62 of 62
+  disp_px    n=62  median   40.8  quartiles [  35.9,   47.9]  max   75.9
+  frozen_px  n=62  median   40.1  quartiles [  35.3,   46.4]  max   76.5
+  bound_px   n=62  median    3.1  quartiles [   2.7,    3.5]  max    5.0
+  gap_px     n=62  median   37.5  quartiles [  32.6,   43.9]  max   71.5
+
+VideoUnmaskSwap train, not moved: 38 episodes
+  gap > 10 px (frozen - bound at t*): 0 of 38
+  frozen error > 10 px at t*:         0 of 38
+  disp_px    n=38  median    0.0  quartiles [   0.0,    0.0]  max    0.1
+  frozen_px  n=38  median    2.7  quartiles [   2.5,    3.0]  max    3.7
+  bound_px   n=38  median    2.7  quartiles [   2.6,    3.0]  max    3.7
+  gap_px     n=38  median    0.0  quartiles [  -0.0,    0.0]  max    0.1
+
+VideoUnmaskSwap train, one target: 46 episodes
+  gap > 10 px (frozen - bound at t*): 33 of 46
+  frozen error > 10 px at t*:         33 of 46
+  disp_px    n=46  median   37.0  quartiles [   0.0,   45.2]  max   53.8
+  frozen_px  n=46  median   36.9  quartiles [   2.9,   45.1]  max   52.5
+  bound_px   n=46  median    3.0  quartiles [   2.4,    3.3]  max    3.9
+  gap_px     n=46  median   33.8  quartiles [   0.0,   41.9]  max   49.9
+
+VideoUnmaskSwap train, two targets: 54 episodes
+  gap > 10 px (frozen - bound at t*): 29 of 54
+  frozen error > 10 px at t*:         29 of 54
+  disp_px    n=54  median   27.3  quartiles [   0.0,   40.9]  max   75.9
+  frozen_px  n=54  median   25.4  quartiles [   2.7,   40.4]  max   76.5
+  bound_px   n=54  median    2.9  quartiles [   2.6,    3.3]  max    5.0
+  gap_px     n=54  median   23.7  quartiles [   0.0,   37.8]  max   71.5
+
+not hidden at t*: none
+failed rows: none
+status != success: none
+frozen nearest the wrong container: 62 of 100; bound: 0 of 100
+replay+analysis 114 s, total 256 s (12 workers)
+per-episode table: /root/logs/ext/VideoUnmaskSwap_memory_demand.csv
+deleted /root/h5/record_dataset_VideoUnmaskSwap.h5
+
+real	4m17.184s
+user	9m24.157s
+sys	7m30.670s

@@ -1,0 +1,141 @@
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/root/envs/sg-main/lib/python3.12/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+ep   0  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.1  bound    2.1  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  11.0 s
+ep   1  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.9  bound    2.9  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  11.1 s
+ep   2  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.4  bound    2.4  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  10.0 s
+ep   3  targets 2  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.9  bound    3.0  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  11.1 s
+ep   4  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.5  bound    3.5  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  11.1 s
+ep   5  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.1  bound    2.1  gap    0.0  wrong-container frozen 0 bound 0  ongoing  7.9 s
+ep   6  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.4  bound    2.4  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  9.8 s
+ep   7  targets 2  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap    0.0  wrong-container frozen 0 bound 0  ongoing  9.8 s
+ep   8  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.8  bound    2.8  gap    0.0  wrong-container frozen 0 bound 0  ongoing  11.1 s
+ep   9  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.0  bound    3.0  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  11.2 s
+ep  10  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.2  bound    2.2  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  11.3 s
+ep  11  targets 2  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.5  bound    2.5  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  9.8 s
+ep  12  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.3  bound    2.3  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.1 s
+ep  13  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.1  bound    3.1  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  4.9 s
+ep  14  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.4  bound    2.4  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.4 s
+ep  15  targets 2  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.4  bound    2.4  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.4 s
+ep  16  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.5  bound    2.5  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.2 s
+ep  17  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap    0.0  wrong-container frozen 0 bound 0  ongoing  4.5 s
+ep  18  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.1  frozen    3.5  bound    3.4  gap    0.0  wrong-container frozen 0 bound 0  ongoing  5.6 s
+ep  19  targets 2  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    1.8  bound    1.8  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.7 s
+ep  20  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.1  bound    3.1  gap    0.0  wrong-container frozen 0 bound 0  ongoing  5.7 s
+ep  21  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    1.4  bound    1.4  gap    0.0  wrong-container frozen 0 bound 0  ongoing  5.7 s
+ep  22  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    1.9  bound    1.9  gap    0.0  wrong-container frozen 0 bound 0  ongoing  5.8 s
+ep  23  targets 2  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.1  bound    3.1  gap    0.0  wrong-container frozen 0 bound 0  ongoing  5.6 s
+ep  24  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.3 s
+ep  25  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.2  bound    2.2  gap    0.0  wrong-container frozen 0 bound 0  ongoing  4.6 s
+ep  26  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.4  bound    2.4  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.5 s
+ep  27  targets 2  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.7 s
+ep  28  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    1.3  bound    1.3  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.8 s
+ep  29  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.0  bound    3.0  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.5 s
+ep  30  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.7  bound    2.7  gap    0.0  wrong-container frozen 0 bound 0  ongoing  6.2 s
+ep  31  targets 2  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.0  bound    2.0  gap    0.0  wrong-container frozen 0 bound 0  ongoing  6.0 s
+ep  32  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.3  bound    3.3  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.9 s
+ep  33  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.2  bound    3.2  gap    0.0  wrong-container frozen 0 bound 0  ongoing  5.1 s
+ep  34  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    1.6  bound    1.5  gap    0.0  wrong-container frozen 0 bound 0  ongoing  5.8 s
+ep  35  targets 2  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.6  bound    2.6  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.9 s
+ep  36  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.9  bound    2.9  gap    0.0  wrong-container frozen 0 bound 0  ongoing  4.9 s
+ep  37  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.7  bound    3.7  gap    0.0  wrong-container frozen 0 bound 0  ongoing  4.3 s
+ep  38  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.9  bound    2.9  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.2 s
+ep  39  targets 2  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.2  bound    3.2  gap    0.0  wrong-container frozen 0 bound 0  ongoing  5.5 s
+ep  40  targets 1  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.3  bound    2.3  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  5.3 s
+ep  41  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.6  bound    2.6  gap    0.0  wrong-container frozen 0 bound 0  ongoing  5.2 s
+ep  42  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.2  bound    2.2  gap    0.0  wrong-container frozen 0 bound 0  ongoing  4.7 s
+ep  43  targets 2  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    1.8  bound    1.8  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  4.5 s
+ep  44  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.1  frozen    3.1  bound    3.0  gap    0.1  wrong-container frozen 0 bound 0  ongoing  4.7 s
+ep  45  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    1.9  bound    1.9  gap    0.0  wrong-container frozen 0 bound 0  ongoing  4.8 s
+ep  46  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    3.2  bound    3.1  gap    0.0  wrong-container frozen 0 bound 0  ongoing  4.7 s
+ep  47  targets 2  green cube  hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.2  bound    2.1  gap    0.0  wrong-container frozen 0 bound 0  ongoing  4.8 s
+ep  48  targets 1  red cube    hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    1.7  bound    1.7  gap    0.0  wrong-container frozen 0 bound 0  ongoing  4.4 s
+ep  49  targets 1  blue cube   hide   32  t*   66 (last_reset_frame)  hidden 1  disp    0.0  frozen    2.8  bound    2.8  gap   -0.0  wrong-container frozen 0 bound 0  ongoing  4.1 s
+
+VideoUnmask test, all: 50 episodes
+  gap > 10 px (frozen - bound at t*): 0 of 50
+  frozen error > 10 px at t*:         0 of 50
+  disp_px    n=50  median    0.0  quartiles [   0.0,    0.0]  max    0.1
+  frozen_px  n=50  median    2.6  quartiles [   2.2,    3.0]  max    3.7
+  bound_px   n=50  median    2.6  quartiles [   2.2,    3.0]  max    3.7
+  gap_px     n=50  median   -0.0  quartiles [  -0.0,    0.0]  max    0.1
+
+VideoUnmask test, not moved: 50 episodes
+  gap > 10 px (frozen - bound at t*): 0 of 50
+  frozen error > 10 px at t*:         0 of 50
+  disp_px    n=50  median    0.0  quartiles [   0.0,    0.0]  max    0.1
+  frozen_px  n=50  median    2.6  quartiles [   2.2,    3.0]  max    3.7
+  bound_px   n=50  median    2.6  quartiles [   2.2,    3.0]  max    3.7
+  gap_px     n=50  median   -0.0  quartiles [  -0.0,    0.0]  max    0.1
+
+VideoUnmask test, one target: 38 episodes
+  gap > 10 px (frozen - bound at t*): 0 of 38
+  frozen error > 10 px at t*:         0 of 38
+  disp_px    n=38  median    0.0  quartiles [   0.0,    0.0]  max    0.1
+  frozen_px  n=38  median    2.6  quartiles [   2.2,    3.0]  max    3.7
+  bound_px   n=38  median    2.6  quartiles [   2.2,    3.0]  max    3.7
+  gap_px     n=38  median    0.0  quartiles [  -0.0,    0.0]  max    0.1
+
+VideoUnmask test, two targets: 12 episodes
+  gap > 10 px (frozen - bound at t*): 0 of 12
+  frozen error > 10 px at t*:         0 of 12
+  disp_px    n=12  median    0.0  quartiles [   0.0,    0.0]  max    0.0
+  frozen_px  n=12  median    2.5  quartiles [   2.1,    2.8]  max    3.2
+  bound_px   n=12  median    2.5  quartiles [   2.1,    2.8]  max    3.2
+  gap_px     n=12  median   -0.0  quartiles [  -0.0,    0.0]  max    0.0
+
+not hidden at t*: none
+failed rows: none
+status != success: [(0, 'ongoing'), (1, 'ongoing'), (2, 'ongoing'), (3, 'ongoing'), (4, 'ongoing'), (5, 'ongoing'), (6, 'ongoing'), (7, 'ongoing'), (8, 'ongoing'), (9, 'ongoing'), (10, 'ongoing'), (11, 'ongoing'), (12, 'ongoing'), (13, 'ongoing'), (14, 'ongoing'), (15, 'ongoing'), (16, 'ongoing'), (17, 'ongoing'), (18, 'ongoing'), (19, 'ongoing'), (20, 'ongoing'), (21, 'ongoing'), (22, 'ongoing'), (23, 'ongoing'), (24, 'ongoing'), (25, 'ongoing'), (26, 'ongoing'), (27, 'ongoing'), (28, 'ongoing'), (29, 'ongoing'), (30, 'ongoing'), (31, 'ongoing'), (32, 'ongoing'), (33, 'ongoing'), (34, 'ongoing'), (35, 'ongoing'), (36, 'ongoing'), (37, 'ongoing'), (38, 'ongoing'), (39, 'ongoing'), (40, 'ongoing'), (41, 'ongoing'), (42, 'ongoing'), (43, 'ongoing'), (44, 'ongoing'), (45, 'ongoing'), (46, 'ongoing'), (47, 'ongoing'), (48, 'ongoing'), (49, 'ongoing')]
+frozen nearest the wrong container: 0 of 50; bound: 0 of 50
+replay+analysis 29 s, total 29 s (12 workers)
+per-episode table: /root/logs/memory_check/VideoUnmask_test_memory_demand.csv
+
+real	0m29.067s
+user	1m58.071s
+sys	1m39.101s
